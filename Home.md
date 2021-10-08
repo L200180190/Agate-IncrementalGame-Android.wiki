@@ -1,0 +1,59 @@
+`Welcome to the Agate-IncrementalGame-Android wiki!`
+
+# Technical Design Document
+## [Incremental Game]
+
+* ### Content Version History
+| Time : 06/10/2021 | 
+| Version : 0.0 | 
+| Author : Ulin Nuha T | 
+| Changes : Initial Document |
+
+* ### Table of Contents
+[Content Version History](#)      
+[Table of Contents](#)
+1. [Introduction](#)
+2. [Technical Overview](#)
+|| [Target System Requirements](#)
+| [Tools Used](#)
+| [Engines & Middleware](#)
+| [File Format](#)
+| [Technical Code](#)
+3. [Technical Features](#)
+4. [Technical Design](#)
+|| [System Architecture](#)
+| [Class Diagram](#)
+| [Database Diagram](#)
+5. [Administrative Data](#)
+|| [Server](#)
+| [Database](#)
+| [Other](#)
+6. [Reusable Codes](#)
+7. [Other Notes](#)
+
+### 1. Introduction
+Incremental Game merupakan sebuah game idle yang mana player harus meng-klik atau men-tap icon koin yang tersedia. Hal ini dilakukan agar player dapat memiliki koin tambahan selain koin yang didapatkan secara otomatis pada tiap detiknya. Game ini menerapkan Singleton pada Pemrograman Berbasis Obyek (OOP). Game ini bertujuan untuk mengisi waktu luang dan menghilangkan stres dengan cara meng-klik koin dan dapat melakukan unlock resource. Incremental Game ini akan dilengkapi dengan fitur-fitur berikut : Collect Gold (Auto Collect dan Tap to Collect), Unlock Resource, Upgrade Level Resource, Save Game secara Lokal, dan Save Game di CLoud.
+
+### 2. Technical Overview
+**`Target System Requirements`**     
+Platform / OS : Android 4.1 | API Level 31
+RAM : 512MB
+
+**`Tools Used`**     
+**Users ||  Tool  ||  Use**      
+**Prog**  ||  SDK   ||  JDK 16     
+**Prog**  || Unity  ||  2018.3.3 f1     
+
+**`Engines & Middleware`**    
+Game Incremental ini menggunakan Unity 2D Game Engine.
+
+**`File Format`**      
+Assets   ||   .png   ||   Images used in Game     
+Scripts   ||   .cs   ||   Script Games
+
+**`Technical Code`**      
+**Platform**   ||   Android      
+**Prog. Language**   ||   C#    
+
+### 3. Technical Features
+_**Collect Gold**_    
