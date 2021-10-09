@@ -32,11 +32,11 @@
 7. [Other Notes](#)
 
 ### 1. Introduction
-Incremental Game merupakan sebuah game idle yang mana player harus meng-klik atau men-tap icon koin yang tersedia. Hal ini dilakukan agar player dapat memiliki koin tambahan selain koin yang didapatkan secara otomatis pada tiap detiknya. Game ini menerapkan Singleton pada Pemrograman Berbasis Obyek (OOP). Game ini bertujuan untuk mengisi waktu luang dan menghilangkan stres dengan cara meng-klik koin dan dapat melakukan unlock resource. Incremental Game ini akan dilengkapi dengan fitur-fitur berikut : Collect Gold (Auto Collect dan Tap to Collect), Unlock Resource, Upgrade Level Resource, Save Game secara Lokal, dan Save Game di CLoud.
+Incremental Game merupakan sebuah game idle yang mana player harus meng-klik atau men-tap icon koin yang tersedia. Hal ini dilakukan agar player dapat memiliki koin tambahan selain koin yang didapatkan secara otomatis pada tiap detiknya. Game ini menerapkan Singleton pada Pemrograman Berbasis Obyek (OOP). Game ini bertujuan untuk mengisi waktu luang dan menghilangkan stres dengan cara meng-klik koin dan dapat melakukan unlock resource. Incremental Game ini akan dilengkapi dengan fitur-fitur berikut : Collect Gold / Coin (Auto Collect dan Tap to Collect), Unlock Resource, Upgrade Level Resource, Save Game secara Lokal, dan Save Game di CLoud.
 
 ### 2. Technical Overview
 **`Target System Requirements`**     
-Platform / OS : Android 4.1 | API Level 31
+Platform / OS : Android 4.1 | API Level 31     
 RAM : 512MB
 
 **`Tools Used`**     
@@ -57,3 +57,7 @@ Scripts   ||   .cs   ||   Script Games
 
 ### 3. Technical Features
 _**Collect Gold**_    
+1. Auto Collect Gold
+Dengan fitur ini player akan mendapatkan skor atau koin secara otomatis tiap detiknya.
+2. Tap to Collect Gold
+Fitur lain yang dapat mengumpulkan koin atau gold yaitu Tap to Collect Gold. Sesuai dengan namanya, player harus men-tap atau klik icon Gold (Coin) yang tersedia untuk mendapatkan koin atau skor.
