@@ -57,7 +57,17 @@ Scripts   ||   .cs   ||   Script Games
 
 ### 3. Technical Features
 _**Collect Gold**_    
-1. Auto Collect Gold
+1. Auto Collect Gold     
 Dengan fitur ini player akan mendapatkan skor atau koin secara otomatis tiap detiknya.
-2. Tap to Collect Gold
+2. Tap to Collect Gold      
 Fitur lain yang dapat mengumpulkan koin atau gold yaitu Tap to Collect Gold. Sesuai dengan namanya, player harus men-tap atau klik icon Gold (Coin) yang tersedia untuk mendapatkan koin atau skor.
+
+_**Unlock Resource**_
+Dalam fitur ini terdapat 4 size atau resource yaitu CLick, Intern Magang, Pegawai Tetap, dan Manajer. Resources akan ditampilkan pertama kali saat player membuka dan memainkan game. Kemudian nantinya player akan dapat melakukan unlock resource untuk membuka resource-resource lain dengan cara klik resource yang telah dapat bisa dibuka (unlocked). Tiap resource terdapat minimal koin yang berbeda yang harus dicapai player (untuk dapat membukanya).
+
+_**Upgrade Level Resource**_
+Player dapat melakukan upgrade level pada tiap resource yang dimainkan sesuai dengan minimal koin yang telah ditentukan. Saat player telah mencapai nilai minimal tersebut maka resource lain akan terb uka, dan player dapat memainkan level pada resource tersebut. 
+
+_**Local Save**_
+
+_**Cloud Save**_
