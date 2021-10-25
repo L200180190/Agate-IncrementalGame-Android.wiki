@@ -75,11 +75,11 @@ _**Cloud Save**_
 Progress game akan tersimpan pada penyimpanan cloud, dimana disini menggunakan Firebase agar mempermudah karena Firebase didesain untuk aplikasi pada mobile (android, ios, dsb). Sehingga dalam hal ini membutuhkan Firebas Unity SDK untuk melakukan implementasi cloud save ke Firebase.
 
 ### 4. Technical Design     
-_**Class Diagram**_     
+_**`Class Diagram`**_     
+![Class Diagram](https://raw.githubusercontent.com/L200180190/Agate-IncrementalGame-Android/main/Class%20Diagram.png)
 
-
-_**Activity Diagram**_     
-
+_**`Activity Diagram`**_    
+![Activity Diagram](https://raw.githubusercontent.com/L200180190/Agate-IncrementalGame-Android/main/Activity%20Diagram.png)
 
 ### 5. Administrative Data      
 --
